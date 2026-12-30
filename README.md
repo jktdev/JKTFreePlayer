@@ -1,6 +1,8 @@
 <div align="center">
 
 # JKT FreePlayer
+[![Downloads](https://img.shields.io/github/downloads/jktdev/JKTFreePlayer/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/jktdev/JKTFreePlayer/releases)
+[![Latest Release](https://img.shields.io/github/v/release/jktdev/JKTFreePlayer?style=for-the-badge&label=Version&color=0366d6)](https://github.com/jktdev/JKTFreePlayer/releases/latest)
 
 **Modern Obsidian Glass Desktop Media Player & `yt-dlp` Frontend**
 
