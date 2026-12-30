@@ -2,6 +2,7 @@
 
 # JKT FreePlayer
 **Modern Obsidian Glass Desktop Media Player & `yt-dlp` Frontend**
+
 [![Downloads](https://img.shields.io/github/downloads/jktdev/JKTFreePlayer/total)](https://github.com/jktdev/JKTFreePlayer/releases)
 
 https://github.com/user-attachments/assets/b351edc7-8379-4fc3-ad49-5958fd1463fc
